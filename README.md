@@ -1,6 +1,8 @@
 # Daily — a tiny habit tracker
 
-**Live:** https://woozyrabbit.github.io/habit-tracker/
+**Live:** https://htmlpreview.github.io/?https://github.com/Woozyrabbit/habit-tracker/blob/main/index.html
+
+(The live link renders this repo's `index.html` directly in the browser.)
 
 A single-file habit tracker with daily ticks, streaks, and browser-local storage. No build step,
 no account, no server, no network requests — `index.html` is the whole app.
